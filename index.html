@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>QuizZone</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!--==========================
+        SIDEBAR
+===========================-->
+
+<aside class="sidebar">
+
+<div class="logo">
+
+<img src="logo.png" alt="QuizZone">
+
+<h2>QuizZone</h2>
+
+</div>
+
+<ul class="menu">
+
+<li class="active">
+<a href="index.html">
+<i class="fa-solid fa-house"></i>
+<span>Home</span>
+</a>
+</li>
+
+<li>
+<a href="quiz-library.html">
+<i class="fa-solid fa-gamepad"></i>
+<span>Play Quiz</span>
+</a>
+</li>
+
+<li>
+<a href="#categories">
+<i class="fa-solid fa-layer-group"></i>
+<span>Categories</span>
+</a>
+</li>
+
+<li>
+<a href="quiz-library.html">
+<i class="fa-solid fa-book"></i>
+<span>Quiz Library</span>
+</a>
+</li>
+
+<li>
+<a href="create-quiz.html">
+<i class="fa-solid fa-plus"></i>
+<span>Create Quiz</span>
+</a>
+</li>
+
+<li>
+<a href="leaderboard.html">
+<i class="fa-solid fa-trophy"></i>
+<span>Leaderboard</span>
+</a>
+</li>
+
+<li>
+<a href="rewards.html">
+<i class="fa-solid fa-gift"></i>
+<span>Rewards</span>
+</a>
+</li>
+
+<li>
+<a href="dashboard.html">
+<i class="fa-solid fa-chart-line"></i>
+<span>Dashboard</span>
+</a>
+</li>
+
+<li>
+<a href="profile.html">
+<i class="fa-solid fa-user"></i>
+<span>Profile</span>
+</a>
+</li>
+
+
+<li>
+<a href="settings.html">
+<i class="fa-solid fa-gear"></i>
+<span>Settings</span>
+</a>
+</li>
+
+<li>
+<a href="#" id="logoutBtn">
+<i class="fa-solid fa-right-from-bracket"></i>
+<span>Logout</span>
+</a>
+</li>
+
+</ul>
+
+<div class="sidebar-divider"></div>
+
+<div class="xp-card">
+
+<img src="badge.png" alt="">
+
+<h3 id="sidebarLevel">Level 1</h3>
+
+<div class="xp-bar">
+
+<div class="xp-fill" id="xpFill"></div>
+
+</div>
+
+<p id="sidebarXP">0 / 2000 XP</p>
+
+</div>
+
+<div class="invite-card">
+
+<img src="gift.png" alt="">
+
+<h3>Invite Friends</h3>
+
+<p>Invite friends and earn XP.</p>
+
+<button id="inviteBtn">Invite</button>
+
+</div>
+
+<div class="sidebar-mascot">
+
+<img src="mascot-idle.png" alt="">
+
+</div>
+
+</aside>
+
+<!--==========================
+        MAIN
+===========================-->
+
+<div class="main">
+
+<!--==========================
+        NAVBAR
+===========================-->
+
+<nav class="navbar">
+
+<div class="left-nav">
+
+<button class="menu-btn">
+
+<i class="fa-solid fa-bars"></i>
+
+</button>
+
+<div class="search-box">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search Quiz...">
+
+</div>
+
+</div>
+
+<div class="right-nav">
+
+<button class="icon-btn">
+
+<i class="fa-solid fa-bell"></i>
+
+<span class="notify">3</span>
+
+</button>
+
+<button class="icon-btn" id="darkMode">
+
+<i class="fa-solid fa-moon"></i>
+
+</button>
+
+<div class="profile">
+
+<img
+id="profileImage"
+src="avatar1.png"
+alt="">
+
+<div>
+
+<h4 id="userName">
+
+Loading...
+
+</h4>
+
+<p id="userLevel">
+
+Level 1
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</nav>
+<!--==========================
+        HERO SECTION
+===========================-->
+
+<section class="hero">
+
+<div class="hero-left">
+
+<span class="hero-tag">
+🔥 Today's Challenge
+</span>
+
+<h1>
+
+Learn,
+<span>Play</span>
+
+& Win Rewards
+
+</h1>
+
+<p>
+
+Master Java, Python, HTML, CSS, DBMS, Aptitude,
+General Knowledge, Science and Sports with interactive quizzes.
+
+Earn XP, collect coins, unlock badges and become the #1 Quiz Champion.
+
+</p>
+
+<div class="hero-buttons">
+
+<button class="play-btn" id="playNowBtn">
+
+<i class="fa-solid fa-play"></i>
+
+Play Now
+
+</button>
+
+<button class="library-btn" id="libraryBtn">
+
+Quiz Library
+
+</button>
+
+</div>
+
+<div class="hero-stats">
+
+<div class="stat-card">
+
+<img src="trophy.png" alt="">
+
+<h3 id="quizCount">200+</h3>
+
+<p>Total Quizzes</p>
+
+</div>
+
+<div class="stat-card">
+
+<img src="coin.png" alt="">
+
+<h3 id="coinCount">0</h3>
+
+<p>Coins</p>
+
+</div>
+
+<div class="stat-card">
+
+<img src="badge.png" alt="">
+
+<h3 id="levelText">Level 1</h3>
+
+<p>Achievements</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="hero-right">
+
+<img src="hero-banner.png" class="hero-banner" alt="">
+
+<img src="mascot-wave.png" class="hero-mascot" alt="">
+
+</div>
+
+</section>
+
+<!--==========================
+      DAILY CHALLENGE
+===========================-->
+
+<section class="daily">
+
+<div class="daily-card">
+
+<div>
+
+<h2>
+
+🔥 Daily Programming Challenge
+
+</h2>
+
+<p>
+
+Complete today's challenge and earn
+
+<strong>150 XP</strong>
+
+</p>
+
+<div class="daily-info">
+
+<span>
+
+<i class="fa-solid fa-clock"></i>
+
+20 Minutes
+
+</span>
+
+<span>
+
+<i class="fa-solid fa-star"></i>
+
+Medium
+
+</span>
+
+<span>
+
+<i class="fa-solid fa-coins"></i>
+
+150 XP
+
+</span>
+
+</div>
+
+</div>
+
+<button
+class="start-btn"
+id="dailyChallengeBtn">
+
+Start Challenge
+
+</button>
+
+</div>
+
+</section>
+
+<!--==========================
+        CATEGORIES
+===========================-->
+
+<section class="categories" id="categories">
+
+<div class="title">
+
+<h2>Browse Categories</h2>
+
+<a href="quiz-library.html">
+
+View All
+
+</a>
+
+</div>
+
+<div class="category-grid">
+
+<div class="category-card" data-category="programming">
+
+<img src="category-programming.png">
+
+<h3>Programming</h3>
+
+<p>40 Questions</p>
+
+</div>
+
+<div class="category-card" data-category="dbms">
+
+<img src="category-dbms.png">
+
+<h3>DBMS</h3>
+
+<p>35 Questions</p>
+
+</div>
+
+<div class="category-card" data-category="aptitude">
+
+<img src="category-aptitude.png">
+
+<h3>Aptitude</h3>
+
+<p>35 Questions</p>
+
+</div>
+
+<div class="category-card" data-category="gk">
+
+<img src="category-gk.png">
+
+<h3>General Knowledge</h3>
+
+<p>30 Questions</p>
+
+</div>
+
+<div class="category-card" data-category="science">
+
+<img src="category-science.png">
+
+<h3>Science</h3>
+
+<p>30 Questions</p>
+
+</div>
+
+<div class="category-card" data-category="sports">
+
+<img src="category-sports.png">
+
+<h3>Sports</h3>
+
+<p>30 Questions</p>
+
+</div>
+
+</div>
+
+</section>
+<!--==========================
+      POPULAR QUIZZES
+===========================-->
+
+<section class="popular">
+
+<div class="title">
+
+<h2>Popular Quizzes</h2>
+
+<a href="quiz-library.html">
+
+See All
+
+</a>
+
+</div>
+
+<div class="quiz-grid">
+
+<div class="quiz-card" data-category="programming">
+
+<img src="java-quiz.png" alt="Java">
+
+<div class="quiz-content">
+
+<span>Programming</span>
+
+<h3>Java Master Quiz</h3>
+
+<p>⭐⭐⭐⭐⭐ (4.9)</p>
+
+<button class="playQuizBtn">Play Now</button>
+
+</div>
+
+</div>
+
+<div class="quiz-card" data-category="programming">
+
+<img src="python-quiz.png" alt="Python">
+
+<div class="quiz-content">
+
+<span>Programming</span>
+
+<h3>Python Challenge</h3>
+
+<p>⭐⭐⭐⭐⭐ (4.8)</p>
+
+<button class="playQuizBtn">Play Now</button>
+
+</div>
+
+</div>
+
+<div class="quiz-card" data-category="programming">
+
+<img src="html-css-quiz.png" alt="HTML">
+
+<div class="quiz-content">
+
+<span>Frontend</span>
+
+<h3>HTML & CSS Quiz</h3>
+
+<p>⭐⭐⭐⭐⭐ (4.9)</p>
+
+<button class="playQuizBtn">Play Now</button>
+
+</div>
+
+</div>
+
+<div class="quiz-card" data-category="science">
+
+<img src="science-quiz.png" alt="Science">
+
+<div class="quiz-content">
+
+<span>Science</span>
+
+<h3>Science Quiz</h3>
+
+<p>⭐⭐⭐⭐ (4.7)</p>
+
+<button class="playQuizBtn">Play Now</button>
+
+</div>
+
+</div>
+
+<div class="quiz-card" data-category="sports">
+
+<img src="sports-quiz.png" alt="Sports">
+
+<div class="quiz-content">
+
+<span>Sports</span>
+
+<h3>Sports Quiz</h3>
+
+<p>⭐⭐⭐⭐⭐ (5.0)</p>
+
+<button class="playQuizBtn">Play Now</button>
+
+</div>
+
+</div>
+
+<div class="quiz-card" data-category="gk">
+
+<img src="world-quiz.png" alt="GK">
+
+<div class="quiz-content">
+
+<span>General Knowledge</span>
+
+<h3>World Quiz</h3>
+
+<p>⭐⭐⭐⭐⭐ (4.8)</p>
+
+<button class="playQuizBtn">Play Now</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!--==========================
+      LEADERBOARD
+===========================-->
+
+<section class="leaderboard">
+
+<div class="title">
+
+<h2>Top Players</h2>
+
+<a href="leaderboard.html">
+
+View All
+
+</a>
+
+</div>
+
+<div class="leaderboard-list" id="leaderboardList">
+
+<div class="player">
+
+<img src="avatar1.png">
+
+<div>
+
+<h3>Shristi</h3>
+
+<p>3250 XP</p>
+
+</div>
+
+<span>#1</span>
+
+</div>
+
+<div class="player">
+
+<img src="avatar2.png">
+
+<div>
+
+<h3>Alex</h3>
+
+<p>3020 XP</p>
+
+</div>
+
+<span>#2</span>
+
+</div>
+
+<div class="player">
+
+<img src="avatar3.png">
+
+<div>
+
+<h3>Emma</h3>
+
+<p>2890 XP</p>
+
+</div>
+
+<span>#3</span>
+
+</div>
+
+<div class="player">
+
+<img src="avatar4.png">
+
+<div>
+
+<h3>Ryan</h3>
+
+<p>2600 XP</p>
+
+</div>
+
+<span>#4</span>
+
+</div>
+
+<div class="player">
+
+<img src="avatar5.png">
+
+<div>
+
+<h3>Olivia</h3>
+
+<p>2450 XP</p>
+
+</div>
+
+<span>#5</span>
+
+</div>
+
+</div>
+
+</section>
+
+<!--==========================
+        REWARDS
+===========================-->
+
+<section class="rewards">
+
+<div class="title">
+
+<h2>Rewards</h2>
+
+<a href="rewards.html">
+
+View All
+
+</a>
+
+</div>
+
+<div class="reward-grid">
+
+<div class="reward-card">
+
+<img src="trophy.png">
+
+<h3>Champion Trophy</h3>
+
+<p>Win 100 Quizzes</p>
+
+</div>
+
+<div class="reward-card">
+
+<img src="gift.png">
+
+<h3>Mystery Gift</h3>
+
+<p>Daily Reward Box</p>
+
+</div>
+
+<div class="reward-card">
+
+<img src="coin.png">
+
+<h3>XP Coins</h3>
+
+<p>Collect More XP</p>
+
+</div>
+
+<div class="reward-card">
+
+<img src="badge.png">
+
+<h3>Achievement Badge</h3>
+
+<p>Unlock Milestones</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!--==========================
+      FLOATING MASCOT
+===========================-->
+
+<div class="floating-mascot">
+
+<img src="mascot-wave.png" alt="Mascot">
+
+</div>
+
+<!--==========================
+      SCROLL TO TOP
+===========================-->
+
+<button id="topBtn">
+
+<i class="fa-solid fa-arrow-up"></i>
+
+</button>
+
+<!--==========================
+          FOOTER
+===========================-->
+
+<footer>
+
+<div class="footer-logo">
+
+<img src="logo.png">
+
+<h2>QuizZone</h2>
+
+</div>
+
+<div class="footer-links">
+
+<a href="#">About</a>
+
+<a href="#">Privacy</a>
+
+<a href="#">Terms</a>
+
+<a href="#">Support</a>
+
+<a href="#">Contact</a>
+
+</div>
+
+<p>
+
+© 2026 QuizZone. All Rights Reserved.
+
+</p>
+
+</footer>
+
+</div>
+
+<script type="module" src="script.js"></script>
+
+</body>
+
+</html>

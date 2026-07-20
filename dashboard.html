@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizZone Dashboard</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- ================= Sidebar ================= -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <h2>QuizZone</h2>
+        </div>
+
+        <ul>
+
+            <li>
+                <a href="index.html">
+                    <i class="fa-solid fa-house"></i>
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="quiz.html">
+                    <i class="fa-solid fa-circle-play"></i>
+                    Play Quiz
+                </a>
+            </li>
+
+            <li>
+                <a href="categories.html">
+                    <i class="fa-solid fa-layer-group"></i>
+                    Categories
+                </a>
+            </li>
+
+            <li class="active">
+                <a href="dashboard.html">
+                    <i class="fa-solid fa-chart-line"></i>
+                    Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="leaderboard.html">
+                    <i class="fa-solid fa-trophy"></i>
+                    Leaderboard
+                </a>
+            </li>
+
+            <li>
+                <a href="rewards.html">
+                    <i class="fa-solid fa-gift"></i>
+                    Rewards
+                </a>
+            </li>
+
+            <li>
+                <a href="profile.html">
+                    <i class="fa-solid fa-user"></i>
+                    Profile
+                </a>
+            </li>
+
+            <li>
+                <a href="library.html">
+                    <i class="fa-solid fa-book-open"></i>
+                    Quiz Library
+                </a>
+            </li>
+
+            <li>
+                <a href="settings.html">
+                    <i class="fa-solid fa-gear"></i>
+                    Settings
+                </a>
+            </li>
+            <li>
+    <a href="#" id="logoutBtn">
+        <i class="fa-solid fa-right-from-bracket"></i>
+        Logout
+    </a>
+</li>
+            
+            
+
+        </ul>
+
+    </aside>
+
+    <!-- ================= Main Content ================= -->
+
+    <main class="main-content">
+
+        <!-- Top Bar -->
+
+        <header class="top-bar">
+
+            <div>
+
+                <h1>Dashboard</h1>
+
+                <p>
+                    Welcome back,
+                    <span id="username">Shristi</span> 👋
+                </p>
+
+            </div>
+
+            <div class="profile-box">
+
+                <img src="images/user.png" id="profileImage">
+
+                <div>
+
+                    <h3 id="profileName">Shristi Gupta</h3>
+
+                    <p id="userRank">
+                        Quiz Master
+                    </p>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- Hero -->
+
+        <section class="hero">
+
+            <div class="hero-left">
+
+                <h2>
+                    Your Learning Journey
+                </h2>
+
+                <p>
+                    Track your quiz progress, unlock achievements,
+                    improve your skills, and compete with friends.
+                </p>
+
+                <button onclick="location.href='instructions.html'">
+                         Play New Quiz
+                </button>
+
+            </div>
+
+            <div class="hero-right">
+
+                <div class="level-card">
+
+                    <h2>
+                        Level
+                    </h2>
+
+                    <h1 id="level">
+                        1
+                    </h1>
+
+                    <p>
+                        Next Level Progress
+                    </p>
+
+                    <div class="progress">
+
+                        <div id="levelProgress"></div>
+
+                    </div>
+
+                    <span id="progressText">
+                        0%
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Statistics Cards -->
+
+        <section class="stats">
+
+            <div class="card">
+                <i class="fa-solid fa-star"></i>
+                <h3>Total XP</h3>
+                <h2 id="totalXP">0</h2>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-coins"></i>
+                <h3>Total Coins</h3>
+                <h2 id="totalCoins">0</h2>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-gamepad"></i>
+                <h3>Quizzes Played</h3>
+                <h2 id="quizPlayed">0</h2>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-fire"></i>
+                <h3>Current Streak</h3>
+                <h2 id="streak">0 Days</h2>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-chart-simple"></i>
+                <h3>Accuracy</h3>
+                <h2 id="accuracy">0%</h2>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-medal"></i>
+                <h3>Highest Score</h3>
+                <h2 id="highestScore">0/10</h2>
+            </div>
+
+        </section>
+                <!-- ================= Category Performance ================= -->
+
+        <section class="performance">
+
+            <div class="performance-table">
+
+                <div class="section-title">
+                    <h2>📚 Category Performance</h2>
+                </div>
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Category</th>
+                            <th>Played</th>
+                            <th>Best Score</th>
+                            <th>Average</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="categoryTable">
+
+                        <tr>
+                            <td>💻 Programming</td>
+                            <td id="programmingPlayed">0</td>
+                            <td id="programmingBest">0/10</td>
+                            <td id="programmingAverage">0%</td>
+                        </tr>
+
+                        <tr>
+                            <td>🗄 DBMS</td>
+                            <td id="dbmsPlayed">0</td>
+                            <td id="dbmsBest">0/10</td>
+                            <td id="dbmsAverage">0%</td>
+                        </tr>
+
+                        <tr>
+                            <td>🧠 Aptitude</td>
+                            <td id="aptitudePlayed">0</td>
+                            <td id="aptitudeBest">0/10</td>
+                            <td id="aptitudeAverage">0%</td>
+                        </tr>
+
+                        <tr>
+                            <td>🌍 General Knowledge</td>
+                            <td id="gkPlayed">0</td>
+                            <td id="gkBest">0/10</td>
+                            <td id="gkAverage">0%</td>
+                        </tr>
+
+                        <tr>
+                            <td>🔬 Science</td>
+                            <td id="sciencePlayed">0</td>
+                            <td id="scienceBest">0/10</td>
+                            <td id="scienceAverage">0%</td>
+                        </tr>
+
+                        <tr>
+                            <td>⚽ Sports</td>
+                            <td id="sportsPlayed">0</td>
+                            <td id="sportsBest">0/10</td>
+                            <td id="sportsAverage">0%</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= Progress & Mission ================= -->
+
+        <section class="middle-grid">
+
+
+            <div class="progress-card">
+
+                <h2>📈 Weekly Progress</h2>
+
+                <canvas id="progressChart"></canvas>
+
+            </div>
+
+
+            <div class="mission-card">
+
+                <h2>🎯 Today's Mission</h2>
+
+                <ul>
+
+                    <li>
+                        ✅ Complete 3 Quizzes
+                    </li>
+
+                    <li>
+                        ⭐ Earn 300 XP
+                    </li>
+
+                    <li>
+                        🪙 Collect 150 Coins
+                    </li>
+
+                    <li>
+                        🏆 Score Above 90%
+                    </li>
+
+                </ul>
+
+                <button>
+
+                    Claim Reward
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= Achievements ================= -->
+
+        <section class="achievement-section">
+
+            <div class="section-title">
+
+                <h2>
+                    🏅 Achievements
+                </h2>
+
+            </div>
+
+            <div class="achievement-grid">
+
+                <div class="achievement">
+
+                    🥉
+
+                    <h3>Bronze</h3>
+
+                </div>
+
+                <div class="achievement">
+
+                    🥈
+
+                    <h3>Silver</h3>
+
+                </div>
+
+                <div class="achievement">
+
+                    🥇
+
+                    <h3>Gold</h3>
+
+                </div>
+
+                <div class="achievement">
+
+                    🔥
+
+                    <h3>7 Day Streak</h3>
+
+                </div>
+
+                <div class="achievement">
+
+                    💯
+
+                    <h3>Perfect Score</h3>
+
+                </div>
+
+                <div class="achievement">
+
+                    👑
+
+                    <h3>Quiz Master</h3>
+
+                </div>
+
+            </div>
+
+        </section>
+                <!-- ================= Recent Quiz History ================= -->
+
+        <section class="history-section">
+
+            <div class="history">
+
+                <div class="section-title">
+                    <h2>📜 Recent Quiz History</h2>
+                </div>
+
+                <div id="historyList">
+
+                    <!-- Filled by dashboard.js -->
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= Bottom Grid ================= -->
+
+        <section class="bottom-grid">
+
+            <!-- Leaderboard -->
+
+            <div class="leaderboard-card">
+
+                <h2>🏆 Leaderboard Preview</h2>
+
+                <div class="leader-item">
+                    <span>🥇 You</span>
+                    <span id="leaderXP">0 XP</span>
+                </div>
+
+                <div class="leader-item">
+                    <span>🥈 Player 2</span>
+                    <span>2350 XP</span>
+                </div>
+
+                <div class="leader-item">
+                    <span>🥉 Player 3</span>
+                    <span>2200 XP</span>
+                </div>
+
+            </div>
+
+
+            <!-- Favourite Category -->
+
+            <div class="favorite-card">
+
+                <h2>❤️ Favourite Category</h2>
+
+                <h3 id="favoriteCategory">
+
+                    Programming
+
+                </h3>
+
+                <p>
+
+                    Played :
+                    <span id="favoritePlayed">
+
+                        0
+
+                    </span>
+                    Times
+
+                </p>
+
+                <p>
+
+                    Average :
+                    <span id="favoriteAverage">
+
+                        0%
+
+                    </span>
+
+                </p>
+
+            </div>
+
+
+            <!-- Time Played -->
+
+            <div class="time-card">
+
+                <h2>⏱ Total Time Played</h2>
+
+                <h1 id="totalTime">
+
+                    0 Min
+
+                </h1>
+
+            </div>
+
+
+            <!-- Rank -->
+
+            <div class="rank-card">
+
+                <h2>👑 Current Rank</h2>
+
+                <h1 id="currentRank">
+
+                    Beginner
+
+                </h1>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= Footer ================= -->
+
+        <footer class="dashboard-footer">
+
+            <p>
+
+                © 2026 QuizZone |
+                Learn • Practice • Achieve 🚀
+
+            </p>
+
+        </footer>
+
+    </main>
+
+</div>
+<!-- ================= Mission Modal ================= -->
+
+<div class="mission-overlay" id="missionOverlay">
+
+    <div class="mission-modal">
+
+        <button class="close-mission" id="closeMission">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="mission-header">
+
+            <div class="mission-icon">🎯</div>
+
+            <h1>Today's Mission</h1>
+
+            <p>Complete today's challenges and unlock amazing rewards.</p>
+
+        </div>
+
+        <div class="mission-list">
+
+            <div class="mission-item">
+
+                <div class="mission-info">
+                    <h3>✅ Complete 3 Quizzes</h3>
+                    <p><span id="quizMissionValue">0</span> / 3</p>
+                </div>
+
+                <div class="progress">
+                    <div id="quizMissionBar" class="mission-progress"></div>
+                </div>
+
+            </div>
+
+            <div class="mission-item">
+
+                <div class="mission-info">
+                    <h3>⭐ Earn 300 XP</h3>
+                    <p><span id="xpMissionValue">0</span> / 300</p>
+                </div>
+
+                <div class="progress">
+                    <div id="xpMissionBar" class="mission-progress"></div>
+                </div>
+
+            </div>
+
+            <div class="mission-item">
+
+                <div class="mission-info">
+                    <h3>🪙 Collect 150 Coins</h3>
+                    <p><span id="coinMissionValue">0</span> / 150</p>
+                </div>
+
+                <div class="progress">
+                    <div id="coinMissionBar" class="mission-progress"></div>
+                </div>
+
+            </div>
+
+            <div class="mission-item">
+
+                <div class="mission-info">
+                    <h3>🏆 Score Above 90%</h3>
+                    <p id="scoreMissionStatus">Not Completed</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="reward-box">
+
+            <h2>🎁 Today's Reward</h2>
+
+            <div class="reward-grid">
+
+                <div>
+                    <h1>500</h1>
+                    <p>Coins</p>
+                </div>
+
+                <div>
+                    <h1>300</h1>
+                    <p>XP</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <button id="claimRewardBtn" class="claim-btn">
+
+            Claim Reward
+
+        </button>
+
+    </div>
+    <div class="reward-success" id="rewardSuccess">
+
+    <div class="reward-icon">🏆</div>
+
+    <h2>Mission Completed!</h2>
+
+    <p>You earned</p>
+
+    <div class="reward-values">
+
+        <div class="reward-box-small">
+            ⭐ <span>+300 XP</span>
+        </div>
+
+        <div class="reward-box-small">
+            🪙 <span>+500 Coins</span>
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+<script type="module" src="auth.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script type="module" src="theme.js"></script>
+<script src="dashboard.js"></script>
+  <script type="module" src="logout.js"></script>
+
+</body>
+</html>

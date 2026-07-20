@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>QuizZone Quiz</title>
+
+<link rel="stylesheet" href="quiz.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="quiz-container">
+
+<div class="quiz-header">
+
+<div>
+
+<h1 id="quizCategory">Programming Quiz</h1>
+
+<p id="questionCounter">Question 1 of 10</p>
+
+</div>
+
+<div class="timer-box">
+
+<i class="fa-solid fa-clock"></i>
+
+<span id="timer">10:00</span>
+
+</div>
+
+</div>
+
+<div class="progress-box">
+
+<div id="progressBar"></div>
+
+</div>
+
+<div class="quiz-body">
+
+<div class="question-section">
+
+<h2 id="questionText">
+
+Loading Question...
+
+</h2>
+
+<div class="options">
+
+<button class="option" id="option0"></button>
+
+<button class="option" id="option1"></button>
+
+<button class="option" id="option2"></button>
+
+<button class="option" id="option3"></button>
+
+</div>
+
+<div class="navigation">
+
+<button id="prevBtn">
+
+<i class="fa-solid fa-arrow-left"></i>
+
+Previous
+
+</button>
+
+<button id="nextBtn">
+
+Next
+
+<i class="fa-solid fa-arrow-right"></i>
+
+</button>
+
+<button id="submitBtn">
+
+<i class="fa-solid fa-paper-plane"></i>
+
+Submit Quiz
+
+</button>
+
+</div>
+
+</div>
+
+<div class="palette-section">
+
+<h3>Questions</h3>
+
+<div class="palette" id="palette">
+
+<button class="palette-btn">1</button>
+
+<button class="palette-btn">2</button>
+
+<button class="palette-btn">3</button>
+
+<button class="palette-btn">4</button>
+
+<button class="palette-btn">5</button>
+
+<button class="palette-btn">6</button>
+
+<button class="palette-btn">7</button>
+
+<button class="palette-btn">8</button>
+
+<button class="palette-btn">9</button>
+
+<button class="palette-btn">10</button>
+
+</div>
+
+<div class="legend">
+
+<div>
+
+<span class="answered"></span>
+
+Answered
+
+</div>
+
+<div>
+
+<span class="current"></span>
+
+Current
+
+</div>
+
+<div>
+
+<span class="notvisited"></span>
+
+Not Visited
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script type="module" src="quiz.js"></script>
+
+</body>
+
+</html>

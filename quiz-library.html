@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Library | QuizZone</title>
+
+    <link rel="stylesheet" href="quiz-library.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="top-header">
+
+            <div>
+                <h1>📚 Quiz Library</h1>
+                <p>Choose a category and start your learning journey.</p>
+            </div>
+
+            <div class="header-buttons">
+                <button id="dashboardBtn">
+                    <i class="fa-solid fa-house"></i>
+                    Dashboard
+                </button>
+
+                <button id="leaderboardBtn">
+                    <i class="fa-solid fa-trophy"></i>
+                    Leaderboard
+                </button>
+            </div>
+
+        </header>
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <i class="fa-solid fa-layer-group"></i>
+                <h2 id="totalCategories">6</h2>
+                <span>Categories</span>
+            </div>
+
+            <div class="stat-card">
+                <i class="fa-solid fa-circle-question"></i>
+                <h2 id="totalQuestions">200</h2>
+                <span>Questions</span>
+            </div>
+
+            <div class="stat-card">
+                <i class="fa-solid fa-star"></i>
+                <h2 id="totalXP">0</h2>
+                <span>XP</span>
+            </div>
+
+            <div class="stat-card">
+                <i class="fa-solid fa-chart-line"></i>
+                <h2 id="playedQuiz">0</h2>
+                <span>Quizzes Played</span>
+            </div>
+
+        </section>
+
+        <section class="search-section">
+
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search category...">
+            </div>
+
+            <div class="filters">
+
+                <button class="filter-btn active" data-filter="all">
+                    All
+                </button>
+
+                <button class="filter-btn" data-filter="easy">
+                    Easy
+                </button>
+
+                <button class="filter-btn" data-filter="medium">
+                    Medium
+                </button>
+
+                <button class="filter-btn" data-filter="hard">
+                    Hard
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="category-grid" id="categoryGrid">
+
+            <!-- Cards will be loaded from quiz-library.js -->
+
+        </section>
+
+    </div>
+
+    <script type="module" src="quiz-library.js"></script>
+
+</body>
+
+</html>

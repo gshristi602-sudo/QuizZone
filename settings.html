@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>QuizZone | Settings</title>
+
+<link rel="stylesheet" href="settings.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="settings-container">
+
+<div class="sidebar">
+
+<h2><i class="fa-solid fa-gear"></i> Settings</h2>
+
+<ul>
+
+<li class="active">
+<a href="#appearance">
+<i class="fa-solid fa-palette"></i>
+Appearance
+</a>
+</li>
+
+<li>
+<a href="#quiz">
+<i class="fa-solid fa-book-open"></i>
+Quiz Preferences
+</a>
+</li>
+
+<li>
+<a href="#notifications">
+<i class="fa-solid fa-bell"></i>
+Notifications
+</a>
+</li>
+
+<li>
+<a href="#gameplay">
+<i class="fa-solid fa-gamepad"></i>
+Gameplay
+</a>
+</li>
+
+<li>
+<a href="#rewards">
+<i class="fa-solid fa-gift"></i>
+Rewards
+</a>
+</li>
+
+<li>
+<a href="#language">
+<i class="fa-solid fa-language"></i>
+Language
+</a>
+</li>
+
+<li>
+<a href="#privacy">
+<i class="fa-solid fa-shield-halved"></i>
+Privacy
+</a>
+</li>
+
+<li>
+<a href="#statistics">
+<i class="fa-solid fa-chart-column"></i>
+Statistics
+</a>
+</li>
+
+<li>
+<a href="#about">
+<i class="fa-solid fa-circle-info"></i>
+About
+</a>
+</li>
+
+<li class="logout">
+
+<a href="login.html" id="logoutBtn">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</a>
+
+</li>
+
+</ul>
+
+</div>
+
+<div class="content">
+
+<section id="appearance" class="card">
+
+<h2>
+
+<i class="fa-solid fa-palette"></i>
+
+Appearance
+
+</h2>
+
+<div class="setting-row">
+
+<span>Dark Mode</span>
+
+<label class="switch">
+
+<input type="checkbox" id="darkMode">
+
+<span class="slider"></span>
+
+</label>
+
+</div>
+
+<div class="setting-row">
+
+<span>Animations</span>
+
+<label class="switch">
+
+<input type="checkbox" id="animationToggle" checked>
+
+<span class="slider"></span>
+
+</label>
+
+</div>
+
+<div class="setting-row">
+
+<span>Theme Color</span>
+
+<select id="themeColor">
+
+<option value="blue">Blue</option>
+
+<option value="purple">Purple</option>
+
+<option value="green">Green</option>
+
+<option value="orange">Orange</option>
+
+</select>
+
+</div>
+
+<div class="setting-row">
+
+<span>Font Size</span>
+
+<select id="fontSize">
+
+<option value="small">Small</option>
+
+<option value="medium" selected>Medium</option>
+
+<option value="large">Large</option>
+
+</select>
+
+</div>
+
+</section>
+<section id="quiz" class="card">
+
+<h2><i class="fa-solid fa-book-open"></i> Quiz Preferences</h2>
+
+<div class="setting-row">
+<span>Difficulty</span>
+<select id="difficulty">
+<option>Easy</option>
+<option selected>Medium</option>
+<option>Hard</option>
+</select>
+</div>
+
+<div class="setting-row">
+<span>Questions Per Quiz</span>
+<select id="questions">
+<option>10</option>
+<option selected>20</option>
+<option>30</option>
+<option>50</option>
+</select>
+</div>
+
+<div class="setting-row">
+<span>Quiz Timer</span>
+<label class="switch">
+<input type="checkbox" id="timerToggle" checked>
+<span class="slider"></span>
+</label>
+</div>
+
+<div class="setting-row">
+<span>Auto Next Question</span>
+<label class="switch">
+<input type="checkbox" id="autoNext">
+<span class="slider"></span>
+</label>
+</div>
+
+<div class="setting-row">
+<span>Sound Effects</span>
+<label class="switch">
+<input type="checkbox" id="soundToggle" checked>
+<span class="slider"></span>
+</label>
+</div>
+
+</section>
+
+<section id="notifications" class="card">
+
+<h2><i class="fa-solid fa-bell"></i> Notifications</h2>
+
+<div class="setting-row">
+<span>Daily Quiz Reminder</span>
+<label class="switch">
+<input type="checkbox" id="dailyReminder" checked>
+<span class="slider"></span>
+</label>
+</div>
+
+<div class="setting-row">
+<span>Weekly Challenge</span>
+<label class="switch">
+<input type="checkbox" id="weeklyChallenge" checked>
+<span class="slider"></span>
+</label>
+</div>
+
+<div class="setting-row">
+<span>Achievement Alerts</span>
+<label class="switch">
+<input type="checkbox" id="achievementAlert" checked>
+<span class="slider"></span>
+</label>
+</div>
+
+<div class="setting-row">
+<span>Reward Notifications</span>
+<label class="switch">
+<input type="checkbox" id="rewardNotification" checked>
+<span class="slider"></span>
+</label>
+</div>
+
+</section>
+
+<section id="gameplay" class="card">
+
+<h2><i class="fa-solid fa-gamepad"></i> Gameplay</h2>
+
+<div class="setting-row">
+<span>Story Mode Difficulty</span>
+
+<select id="storyDifficulty">
+
+<option>Easy</option>
+
+<option selected>Medium</option>
+
+<option>Hard</option>
+
+</select>
+
+</div>
+
+<div class="setting-row">
+
+<span>Background Music</span>
+
+<label class="switch">
+
+<input type="checkbox" id="musicToggle" checked>
+
+<span class="slider"></span>
+
+</label>
+
+</div>
+
+<div class="setting-row">
+
+<span>Mini Game Sound</span>
+
+<label class="switch">
+
+<input type="checkbox" id="miniGameSound" checked>
+
+<span class="slider"></span>
+
+</label>
+
+</div>
+
+<div class="setting-row">
+
+<span>Confetti Effects</span>
+
+<label class="switch">
+
+<input type="checkbox" id="confettiToggle" checked>
+
+<span class="slider"></span>
+
+</label>
+
+</div>
+
+</section>
+<section id="rewards" class="card">
+
+<h2><i class="fa-solid fa-gift"></i> Rewards</h2>
+
+<div class="setting-row">
+<span>Reward Animations</span>
+<label class="switch">
+<input type="checkbox" id="rewardAnimation" checked>
+<span class="slider"></span>
+</label>
+</div>
+
+<div class="setting-row">
+<span>Daily Reward Reminder</span>
+<label class="switch">
+<input type="checkbox" id="rewardReminder" checked>
+<span class="slider"></span>
+</label>
+</div>
+
+<div class="setting-row">
+<span>Show Reward History</span>
+<label class="switch">
+<input type="checkbox" id="rewardHistory" checked>
+<span class="slider"></span>
+</label>
+</div>
+
+</section>
+
+<section id="language" class="card">
+
+<h2><i class="fa-solid fa-language"></i> Language</h2>
+
+<div class="setting-row">
+
+<span>App Language</span>
+
+<select id="languageSelect">
+
+<option selected>English</option>
+
+<option>Hindi</option>
+
+<option>Bengali</option>
+
+</select>
+
+</div>
+
+</section>
+
+<section id="privacy" class="card">
+
+<h2><i class="fa-solid fa-shield-halved"></i> Privacy</h2>
+
+<div class="setting-row">
+
+<span>Remember Login</span>
+
+<label class="switch">
+
+<input type="checkbox" id="rememberLogin" checked>
+
+<span class="slider"></span>
+
+</label>
+
+</div>
+
+<div class="setting-row">
+
+<span>Auto Login</span>
+
+<label class="switch">
+
+<input type="checkbox" id="autoLogin">
+
+<span class="slider"></span>
+
+</label>
+
+</div>
+
+<div class="setting-row">
+
+<button class="danger-btn" id="clearHistory">
+
+Clear Quiz History
+
+</button>
+
+</div>
+
+<div class="setting-row">
+
+<button class="danger-btn" id="clearCache">
+
+Clear Cache
+
+</button>
+
+</div>
+
+</section>
+
+<section id="statistics" class="card">
+
+<h2><i class="fa-solid fa-chart-column"></i> Statistics</h2>
+
+<div class="stats-grid">
+
+<div class="stat-box">
+<h3 id="quizPlayed">0</h3>
+<p>Quizzes Played</p>
+</div>
+
+<div class="stat-box">
+<h3 id="highestScore">0%</h3>
+<p>Highest Score</p>
+</div>
+
+<div class="stat-box">
+<h3 id="averageScore">0%</h3>
+<p>Average Score</p>
+</div>
+
+<div class="stat-box">
+<h3 id="storyProgress">0%</h3>
+<p>Story Progress</p>
+</div>
+
+<div class="stat-box">
+<h3 id="achievementCount">0</h3>
+<p>Achievements</p>
+</div>
+
+<div class="stat-box">
+<h3 id="gamePlayed">0</h3>
+<p>Mini Games</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="about" class="card">
+
+<h2><i class="fa-solid fa-circle-info"></i> About QuizZone</h2>
+
+<div class="about-box">
+
+<p><strong>Version</strong> : 1.0.0</p>
+
+<p><strong>Developer</strong> : Shristi Gupta</p>
+
+<p><strong>University</strong> : Amity University Kolkata</p>
+
+<p><strong>Framework</strong> : HTML • CSS • JavaScript • Firebase</p>
+
+<p><strong>Status</strong> : Premium Student Project</p>
+
+</div>
+
+</section>
+
+</div>
+
+</div>
+<script type="module" src="theme.js"></script>
+
+<script type="module" src="settings.js"></script>
+
+</body>
+
+</html>

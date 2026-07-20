@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>QuizZone | Profile</title>
+
+    <link rel="stylesheet" href="profile.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- ================= Sidebar ================= -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-graduation-cap"></i>
+
+            <h2>QuizZone</h2>
+
+        </div>
+
+        <ul>
+
+            <li>
+                <a href="index.html">
+                    <i class="fa-solid fa-house"></i>
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="quiz.html">
+                    <i class="fa-solid fa-circle-play"></i>
+                    Play Quiz
+                </a>
+            </li>
+
+            <li>
+                <a href="categories.html">
+                    <i class="fa-solid fa-layer-group"></i>
+                    Categories
+                </a>
+            </li>
+
+            <li>
+                <a href="dashboard.html">
+                    <i class="fa-solid fa-chart-line"></i>
+                    Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="leaderboard.html">
+                    <i class="fa-solid fa-trophy"></i>
+                    Leaderboard
+                </a>
+            </li>
+
+            <li>
+                <a href="rewards.html">
+                    <i class="fa-solid fa-gift"></i>
+                    Rewards
+                </a>
+            </li>
+
+            <li class="active">
+                <a href="profile.html">
+                    <i class="fa-solid fa-user"></i>
+                    Profile
+                </a>
+            </li>
+
+            <li>
+                <a href="library.html">
+                    <i class="fa-solid fa-book-open"></i>
+                    Quiz Library
+                </a>
+            </li>
+
+            <li>
+                <a href="settings.html">
+                    <i class="fa-solid fa-gear"></i>
+                    Settings
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- ================= Main Content ================= -->
+
+    <main class="main-content">
+
+        <div class="profile-header">
+
+            <div class="profile-cover"></div>
+
+            <div class="profile-content">
+
+                <div class="profile-image-box">
+
+                    <img src="images/user.png"
+                        id="profileImage">
+
+                    <button id="editPhoto">
+
+                        <i class="fa-solid fa-camera"></i>
+
+                    </button>
+
+                </div>
+
+                <div class="profile-info">
+
+                    <h1 id="userName">
+
+                        Shristi Gupta
+
+                    </h1>
+
+                    <p id="userEmail">
+
+                        shristigupta7971@gmail.com
+
+                    </p>
+
+                    <div class="badges">
+
+                        <span class="badge">
+
+                            👑 Quiz Master
+
+                        </span>
+
+                        <span class="badge">
+
+                            ⭐ Level 1
+
+                        </span>
+
+                        <span class="badge">
+
+                            🏆 Beginner
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <button class="edit-btn">
+
+                    <i class="fa-solid fa-pen"></i>
+
+                    Edit Profile
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- ================= Statistics ================= -->
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-star"></i>
+
+                <h3>Total XP</h3>
+
+                <h1 id="xp">
+
+                    0
+
+                </h1>
+
+            </div>
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-coins"></i>
+
+                <h3>Coins</h3>
+
+                <h1 id="coins">
+
+                    250
+
+                </h1>
+
+            </div>
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-layer-group"></i>
+
+                <h3>Level</h3>
+
+                <h1 id="level">
+
+                    1
+
+                </h1>
+
+            </div>
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-fire"></i>
+
+                <h3>Streak</h3>
+
+                <h1 id="streak">
+
+                    0
+
+                </h1>
+
+            </div>
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-chart-simple"></i>
+
+                <h3>Accuracy</h3>
+
+                <h1 id="accuracy">
+
+                    0%
+
+                </h1>
+
+            </div>
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-medal"></i>
+
+                <h3>Highest Score</h3>
+
+                <h1 id="highestScore">
+
+                    0 / 10
+
+                </h1>
+
+            </div>
+
+        </section>
+
+        <!-- ================= Progress ================= -->
+
+        <section class="progress-section">
+
+            <div class="progress-card">
+
+                <h2>
+
+                    Learning Progress
+
+                </h2>
+
+                <div class="progress-bar">
+
+                    <div
+                        class="progress-fill"
+                        id="progressFill">
+
+                    </div>
+
+                </div>
+
+                <p id="progressText">
+
+                    0% Completed
+
+                </p>
+
+            </div>
+
+        </section>
+        <!-- ================= Main Grid ================= -->
+
+<section class="profile-grid">
+
+    <!-- Achievements -->
+
+    <div class="profile-card">
+
+        <div class="card-title">
+
+            <h2>🏆 Achievements</h2>
+
+        </div>
+
+        <div class="achievement-grid">
+
+            <div class="achievement">
+                <span>🥉</span>
+                <h4>Bronze</h4>
+            </div>
+
+            <div class="achievement">
+                <span>🥈</span>
+                <h4>Silver</h4>
+            </div>
+
+            <div class="achievement">
+                <span>🥇</span>
+                <h4>Gold</h4>
+            </div>
+
+            <div class="achievement">
+                <span>👑</span>
+                <h4>Quiz Master</h4>
+            </div>
+
+            <div class="achievement">
+                <span>🔥</span>
+                <h4>7 Day Streak</h4>
+            </div>
+
+            <div class="achievement">
+                <span>💯</span>
+                <h4>Perfect Score</h4>
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- Personal Information -->
+
+    <div class="profile-card">
+
+        <div class="card-title">
+
+            <h2>👤 Personal Information</h2>
+
+        </div>
+
+        <div class="info-list">
+
+            <div class="info-row">
+
+                <span>Full Name</span>
+
+                <strong id="fullName">
+
+                    Shristi Gupta
+
+                </strong>
+
+            </div>
+
+            <div class="info-row">
+
+                <span>Email</span>
+
+                <strong id="email">
+
+                    shristigupta7971@gmail.com
+
+                </strong>
+
+            </div>
+
+            <div class="info-row">
+
+                <span>Joined</span>
+
+                <strong id="joined">
+
+                    July 2026
+
+                </strong>
+
+            </div>
+
+            <div class="info-row">
+
+                <span>Rank</span>
+
+                <strong id="rank">
+
+                    Beginner
+
+                </strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= Activity ================= -->
+
+<section class="profile-card">
+
+    <div class="card-title">
+
+        <h2>📈 Weekly Activity</h2>
+
+    </div>
+
+    <canvas id="activityChart"></canvas>
+
+</section>
+
+
+
+<!-- ================= Recent Quiz ================= -->
+
+<section class="profile-card">
+
+    <div class="card-title">
+
+        <h2>📚 Recent Quiz History</h2>
+
+    </div>
+
+    <div id="history">
+
+        <div class="history-item">
+
+            <div>
+
+                <h3>Java Quiz</h3>
+
+                <small>Programming</small>
+
+            </div>
+
+            <span>9 / 10</span>
+
+        </div>
+
+        <div class="history-item">
+
+            <div>
+
+                <h3>DBMS Quiz</h3>
+
+                <small>Database</small>
+
+            </div>
+
+            <span>8 / 10</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= Account ================= -->
+
+<section class="profile-card">
+
+    <div class="card-title">
+
+        <h2>⚙ Account Settings</h2>
+
+    </div>
+
+    <div class="account-buttons">
+
+        <button id="editProfile">
+
+            <i class="fa-solid fa-user-pen"></i>
+
+            Edit Profile
+
+        </button>
+
+        <button id="changePassword">
+
+            <i class="fa-solid fa-lock"></i>
+
+            Change Password
+
+        </button>
+
+        <button id="downloadData">
+
+            <i class="fa-solid fa-download"></i>
+
+            Download Data
+
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<footer class="profile-footer">
+
+    © 2026 QuizZone • Learn • Practice • Achieve 🚀
+
+</footer>
+
+</main>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script type="module" src="profile.js"></script>
+
+</body>
+
+</html>

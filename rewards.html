@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>QuizZone Rewards</title>
+
+<link rel="stylesheet" href="reward.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!--==========================
+        HERO
+===========================-->
+
+<section class="reward-hero">
+
+<div class="overlay"></div>
+
+<div class="hero-content">
+
+<span class="tag">
+
+🏆 Rewards Center
+
+</span>
+
+<h1>
+
+Earn Rewards
+
+<span>Play Games</span>
+
+Unlock Legends
+
+</h1>
+
+<p>
+
+Play quizzes, complete challenges, open treasure chests,
+
+spin the lucky wheel and unlock premium rewards.
+
+</p>
+
+<div class="hero-buttons">
+
+<button id="dailyRewardBtn">
+
+🎁 Claim Daily Reward
+
+</button>
+
+<button id="shopBtn">
+
+🛒 Reward Shop
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!--==========================
+      USER STATS
+===========================-->
+
+<section class="stats">
+
+<div class="stat-card">
+
+<div class="icon">
+
+🪙
+
+</div>
+
+<h2 id="coinCount">
+
+2500
+
+</h2>
+
+<p>Total Coins</p>
+
+</div>
+
+<div class="stat-card">
+
+<div class="icon">
+
+⭐
+
+</div>
+
+<h2 id="xpCount">
+
+18500
+
+</h2>
+
+<p>Total XP</p>
+
+</div>
+
+<div class="stat-card">
+
+<div class="icon">
+
+💎
+
+</div>
+
+<h2 id="gemCount">
+
+42
+
+</h2>
+
+<p>Gems</p>
+
+</div>
+
+<div class="stat-card">
+
+<div class="icon">
+
+👑
+
+</div>
+
+<h2 id="levelCount">
+
+15
+
+</h2>
+
+<p>Current Level</p>
+
+</div>
+
+</section>
+
+<!--==========================
+      LEVEL PROGRESS
+===========================-->
+
+<section class="progress-section">
+
+<h2>
+
+Level Progress
+
+</h2>
+
+<div class="progress-card">
+
+<div class="progress-top">
+
+<span>
+
+Level 15
+
+</span>
+
+<span>
+
+82%
+
+</span>
+
+</div>
+
+<div class="progress-bar">
+
+<div class="progress-fill" id="progressFill"></div>
+
+</div>
+
+<p>
+
+820 XP remaining to reach Level 16
+
+</p>
+
+</div>
+
+</section>
+
+<!--==========================
+      DAILY STREAK
+===========================-->
+
+<section class="streak">
+
+<div class="streak-card">
+
+<div>
+
+<h2>
+
+🔥 Daily Streak
+
+</h2>
+
+<p>
+
+Login every day to unlock bigger rewards.
+
+</p>
+
+</div>
+
+<div class="streak-circle">
+
+7
+
+<span>Days</span>
+
+</div>
+
+</div>
+
+</section>
+
+<!--==========================
+      QUICK ACTIONS
+===========================-->
+
+<section class="actions">
+
+<h2>
+
+Quick Rewards
+
+</h2>
+
+<div class="action-grid">
+
+<div class="action-card">
+
+🎁
+
+<h3>
+
+Treasure Chests
+
+</h3>
+
+<p>
+
+Open mysterious chests.
+
+</p>
+
+</div>
+
+<div class="action-card" onclick="window.location.href='spin-wheel.html'">
+
+🎡
+
+<h3>
+
+Lucky Spin
+
+</h3>
+
+<p>
+
+Spin every 24 hours.
+
+</p>
+
+</div>
+
+<div class="action-card">
+
+🎮
+
+<h3>
+
+Mini Games
+
+</h3>
+
+<p>
+
+Play and earn coins.
+
+</p>
+
+</div>
+
+<div class="action-card">
+
+🏅
+
+<h3>
+
+Achievements
+
+</h3>
+
+<p>
+
+Unlock premium badges.
+
+</p>
+
+</div>
+
+<div class="action-card">
+
+🛒
+
+<h3>
+
+Reward Shop
+
+</h3>
+
+<p>
+
+Buy skins and themes.
+
+</p>
+
+</div>
+
+<div class="action-card">
+
+🌍
+
+<h3>
+
+Story Mode
+
+</h3>
+
+<p>
+
+Complete worlds and bosses.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+<!--==========================
+      TREASURE CHESTS
+===========================-->
+
+<section class="treasure">
+
+<h2>🎁 Treasure Chests</h2>
+
+<p>Open a chest and discover your surprise reward.</p>
+
+<div class="chest-grid">
+
+<div class="chest-card" data-type="wood">
+<img src="wood-chest.png" alt="">
+<h3>Wood Chest</h3>
+<span>Free</span>
+<button class="openChest">Open</button>
+</div>
+
+<div class="chest-card" data-type="silver">
+<img src="silver-chest.png" alt="">
+<h3>Silver Chest</h3>
+<span>100 Coins</span>
+<button class="openChest">Open</button>
+</div>
+
+<div class="chest-card" data-type="gold">
+<img src="gold-chest.png" alt="">
+<h3>Gold Chest</h3>
+<span>250 Coins</span>
+<button class="openChest">Open</button>
+</div>
+
+<div class="chest-card legendary" data-type="diamond">
+<img src="diamond-chest.png" alt="">
+<h3>Diamond Chest</h3>
+<span>500 Coins</span>
+<button class="openChest">Open</button>
+</div>
+
+</div>
+
+</section>
+<!--==========================
+      FEATURED REWARD
+===========================-->
+
+<section class="featured">
+
+<div class="featured-card">
+
+<div>
+
+<h2>
+
+🌟 Legendary Reward
+
+</h2>
+
+<p>
+
+Reach Level 20 to unlock the
+
+Legendary Dragon Avatar,
+
+5000 Coins,
+
+100 Gems,
+
+Exclusive Theme,
+
+Premium Badge
+
+and Golden Certificate.
+
+</p>
+
+<button>
+
+View Reward
+
+</button>
+
+</div>
+
+<img src="dragon-reward.png" alt="">
+
+</div>
+
+</section>
+
+<!--==========================
+      UPCOMING
+===========================-->
+
+<section class="coming">
+
+<h2>
+
+Coming Soon
+
+</h2>
+
+<div class="coming-grid">
+
+<div class="coming-card">
+
+🏆 Boss Battle
+
+</div>
+
+<div class="coming-card">
+
+⚔ Multiplayer Arena
+
+</div>
+
+<div class="coming-card">
+
+🎯 Weekly Tournament
+
+</div>
+
+<div class="coming-card">
+
+👑 Clan Rewards
+
+</div>
+
+</div>
+
+</section>
+
+<script src="reward.js"></script>
+
+</body>
+
+</html>
